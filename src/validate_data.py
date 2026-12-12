@@ -77,7 +77,7 @@ def build_expectations(cfg: DatasetConfig, ref: pd.DataFrame) -> list:
     # 4. Catégorielles : modalités vues à l'entraînement (une autre est inconnue du modèle)
     for col in categorical:
         observed = sorted(ref[col].dropna().unique().tolist(), key=str)
-        add(E.ExpectColumnValuesToBeInSet(column=col, value_set=observed, mostly=MOSTLY))
+        add(E.ExpectColumnValuesToBeInSet(column=col, value_set=observed))
 
     # 5. Cible : classes connues ; part de la classe positive entre la moitié et le double
     #    de celle de l'entraînement (« mostly » = part minimale des valeurs dans l'ensemble)

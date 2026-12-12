@@ -647,7 +647,6 @@
       "id": "a1eae38b-d57c-4c78-99be-0f448ea93c20",
       "kwargs": {
         "column": "checking_status",
-        "mostly": 0.99,
         "value_set": [
           "0<=X<200",
           "<0",
@@ -663,7 +662,6 @@
       "id": "fe31380c-2d12-4986-882e-b0a0721bac6a",
       "kwargs": {
         "column": "credit_history",
-        "mostly": 0.99,
         "value_set": [
           "all paid",
           "critical/other existing credit",
@@ -680,7 +678,6 @@
       "id": "6d56a3ea-08f2-400b-8634-d5924aca1841",
       "kwargs": {
         "column": "purpose",
-        "mostly": 0.99,
         "value_set": [
           "business",
           "domestic appliance",
@@ -702,7 +699,6 @@
       "id": "c4ff3224-8b7b-4a76-ae17-1381ac45ee5a",
       "kwargs": {
         "column": "savings_status",
-        "mostly": 0.99,
         "value_set": [
           "100<=X<500",
           "500<=X<1000",
@@ -719,7 +715,6 @@
       "id": "72b22641-2ca9-4a77-b9b6-400a79bcafee",
       "kwargs": {
         "column": "employment",
-        "mostly": 0.99,
         "value_set": [
           "1<=X<4",
           "4<=X<7",
@@ -736,7 +731,6 @@
       "id": "4de340e4-603d-4c0a-a2f8-edfe3bb15805",
       "kwargs": {
         "column": "personal_status",
-        "mostly": 0.99,
         "value_set": [
           "female div/dep/mar",
           "male div/sep",
@@ -752,7 +746,6 @@
       "id": "0844bd1b-d065-47d3-969a-311f5947c1d8",
       "kwargs": {
         "column": "other_parties",
-        "mostly": 0.99,
         "value_set": [
           "co applicant",
           "guarantor",
@@ -767,7 +760,6 @@
       "id": "24533628-e28f-4e05-80ee-f49b620a67cf",
       "kwargs": {
         "column": "property_magnitude",
-        "mostly": 0.99,
         "value_set": [
           "car",
           "life insurance",
@@ -783,7 +775,6 @@
       "id": "a1ee30da-42bd-4ae6-9176-c86abbabcf43",
       "kwargs": {
         "column": "other_payment_plans",
-        "mostly": 0.99,
         "value_set": [
           "bank",
           "none",
@@ -798,7 +789,6 @@
       "id": "c965a91c-103c-4749-aece-b46107b4144c",
       "kwargs": {
         "column": "housing",
-        "mostly": 0.99,
         "value_set": [
           "for free",
           "own",
@@ -813,7 +803,6 @@
       "id": "61823152-9430-4638-b0d2-0f06992404c8",
       "kwargs": {
         "column": "job",
-        "mostly": 0.99,
         "value_set": [
           "high qualif/self emp/mgmt",
           "skilled",
@@ -829,7 +818,6 @@
       "id": "0300f3cb-98c4-4317-942d-37fad0a07de9",
       "kwargs": {
         "column": "own_telephone",
-        "mostly": 0.99,
         "value_set": [
           "none",
           "yes"
@@ -843,7 +831,6 @@
       "id": "3768197d-293b-4fa0-ae37-2b534c679bb1",
       "kwargs": {
         "column": "foreign_worker",
-        "mostly": 0.99,
         "value_set": [
           "no",
           "yes"
@@ -867,7 +854,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "description": "Au moins 15% de \u00ab bad \u00bb",
+      "description": "Au moins 15% de « bad »",
       "id": "4bba7949-58ba-4a05-8721-e5630204f0eb",
       "kwargs": {
         "column": "credit_risk",
@@ -881,7 +868,7 @@
       "type": "expect_column_values_to_be_in_set"
     },
     {
-      "description": "Au plus 60% de \u00ab bad \u00bb",
+      "description": "Au plus 60% de « bad »",
       "id": "94ffc01a-529e-4c08-9092-b3b7d8021305",
       "kwargs": {
         "column": "credit_risk",
