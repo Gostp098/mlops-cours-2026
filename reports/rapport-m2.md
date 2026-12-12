@@ -7,7 +7,7 @@
 
 Ce laboratoire compare deux orchestrateurs pour un pipeline de machine learning de scoring de crédit. Le pipeline comprend six étapes : ingestion, validation, préparation des variables, entraînement, évaluation et enregistrement du modèle. Il utilise le dataset german-credit, composé de 1 000 lignes et 20 variables. Les composants sont exécutés dans des conteneurs à partir de l'image localhost:5001/scoring-pipeline:1.0.0. Avec Kubeflow Pipelines (KFP), les étapes s'exécutent sur un cluster Kubernetes local Kind. Un DAG équivalent a été créé avec Airflow et KubernetesPodOperator, afin de réutiliser la même image et le même code métier. Le pipeline KFP a été téléversé et exécuté avec succès. Le DAG Airflow a été écrit et sa syntaxe Python vérifiée, mais Airflow n'a pas pu être installé complètement.
 
-## 2. Résultats quantitatifs
+## 2. Resultats quantitatifs
 
 | Mesure | KFP | Airflow |
 |---|---|---|
