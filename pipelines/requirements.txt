@@ -1,0 +1,8 @@
+mlflow-skinny>=3.16,<4
+scikit-learn>=1.9,<2
+skops>=0.16,<0.17
+pandas>=2.2,<3
+numpy>=2.3,<3
+pyarrow>=20,<26
+pyyaml>=6.0,<7
+boto3>=1.43,<2
