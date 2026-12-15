@@ -1,0 +1,9 @@
+.venv/
+docker-cache/
+.git/
+.env
+**/.env
+*.pkl
+**/*.pkl
+__pycache__/
+**/__pycache__/
