@@ -96,12 +96,15 @@ def get_metadata():
         "features": {"numeric": cfg.numeric, "categorical": cfg.categorical},
         "model": {k: metadata.get(k) for k in MODEL_KEYS},
     }
+
+
 @app.get("/version")
 def version():
     return {
         "version": API_VERSION,
         "model_version": MODEL_VERSION,
     }
+
 
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest):

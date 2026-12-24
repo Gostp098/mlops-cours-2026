@@ -1,4 +1,5 @@
 """Lab 0 smoke test — verify MLflow tracking and artifact logging."""
+
 import mlflow
 
 mlflow.set_tracking_uri("http://localhost:5000")
